@@ -1,0 +1,19 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  color: #f3f4f6;
+  background-color: #16171d;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background-color: #16171d;
+}
+
+#root {
+  width: 100%;
+}
